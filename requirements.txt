@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langgraph
+requests
+pymupdf
+pydantic
+python-dotenv
+structlog
